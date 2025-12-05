@@ -1,0 +1,16 @@
+[package]
+name = "tfs_http_cluster"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tfs = { path = "../tfs" }
+tfs_http = { path = "../tfs_http" }
+tfs_node_cluster = { path = "../tfs_node_cluster" }
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+uuid = { workspace = true }
+chrono = { workspace = true }
+tokio = { version = "1.0", features = ["full"] }
+reqwest = { version = "0.12.12", default-features = false, features = ["rustls-tls", "json", "blocking"] }
+http = "1.0"
